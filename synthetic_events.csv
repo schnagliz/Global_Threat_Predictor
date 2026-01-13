@@ -1,0 +1,12 @@
+timestamp,country,event_type,description,severity_score
+2025-07-01,USA,ddos_attack,Massive DDoS attack on gov servers, 0.8
+2025-07-01,China,port_scan,Unusual scna activity in Beijing, 0.5
+2025-07-02,Germany,data_breach,Hospital data stolen, 0.9
+2025-07-03,Russia,trojan_alert,Trojan spreading via spam emails,0.6
+2025-07-04,USA,malware_detected,New variant detected by FBI,0.7
+2025-07-05,UK,ransomware_attack,City council systems encrypted,0.8
+2025-07-06,India,phishing_campaign,Banking customers targeted via SMS,0.5
+2025-07-07,France,ddos_attack,Major ISP experienced service disruption,0.6
+2025-07-08,Brazil,credential_leak,Employee login database exposed online,0.7
+2025-07-09,Japan,supply_chain_attack,Compromised software update identified,0.8
+
